@@ -1,45 +1,82 @@
-<div align="center">
-  <img src="https://rishavanand.github.io/static/images/greetings.gif" align="center" style="width: 100%" />
-</div>
+# Caleb Okyere
 
-### <div align="center">I'm Caleb Okyere, a Full-Stack Software Engineer 👨‍💻</div>
+**Senior Full-Stack Engineer** · Python & JavaScript/TypeScript  
+Accra, Ghana
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=devCabey&theme=light&row=2&column=6" alt="GitHub Trophies" />
-</p>
+I build and ship full-stack web products—APIs, user interfaces, and containerized deployments—across the Python and JavaScript ecosystems.
 
-- 🔭 I’m currently working on my portfolio
-- ❓ Ask me about anything related to MERN stack and related technologies
-- ⚡ Fun Question: Does the learning ever end for a software engineer?
+## About
 
-## Connect with me
+I work end to end on web applications: designing API boundaries, implementing backend services, and delivering frontend experiences that are maintainable in production. My public work spans **Node.js** and **Python (Flask)** backends, **React**, **Next.js**, and **Vue** frontends, and **GraphQL** where a typed API layer fits the product.
 
-<div align="center">
-  <a href="https://github.com/devCabey" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-  <a href="https://twitter.com/devCabey" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/twitter-%2300acee.svg?&style=for-the-badge&logo=twitter&logoColor=white" alt="twitter" />
-  </a>
-  <a href="https://www.linkedin.com/in/caleb-okyere-296039169" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-</div>
+I care about runnable projects—Docker Compose for local and deploy-shaped setups, clear READMEs, and pragmatic trade-offs over stack hype. Recent focus includes TypeScript-first full-stack apps and product-style builds rather than tutorial clones.
 
-## GitHub Stats
+## Core stack
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=devCabey&show_icons=true&count_private=true&hide_border=true" alt="GitHub stats" />
-</p>
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, JavaScript, TypeScript |
+| **Backend** | Node.js, Flask, GraphQL |
+| **Frontend** | React, Next.js, Vue |
+| **Platform** | Docker, Docker Compose; Kubernetes/EKS (project work) |
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devCabey&hide_border=true&layout=compact" alt="Top languages" />
-</p>
+## Featured work
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=devCabey" alt="GitHub streak" />
-</p>
+### [bible_app](https://github.com/devCabey/bible_app)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=devCabey&style=flat-square" alt="Profile views" />
-</p>
+AI-assisted Bible quotation app with a split client/server layout and containerized workflow.
+
+**Stack:** React, Vite, TypeScript, Node.js, Docker Compose  
+**Notes:** Multi-service setup (client, server, database); verse data and extraction utilities on the backend.
+
+### [ecommerce-assessment](https://github.com/devCabey/ecommerce-assessment)
+
+E-commerce flow with a GraphQL API and separate storefront and admin surfaces.
+
+**Stack:** TypeScript, GraphQL, React, Vite  
+**Notes:** Client and admin apps against a shared GraphQL engine; structured for catalog, cart, and checkout flows.
+
+### [project-coffeeshop](https://github.com/devCabey/project-coffeeshop)
+
+Full-stack café menu application with role-based access for public users, baristas, and managers.
+
+**Stack:** Python (Flask), SQLAlchemy, TypeScript, Ionic  
+**Notes:** Backend API with Auth0 integration; frontend consumes REST endpoints for drinks and recipes.
+
+### [devTrack](https://github.com/devCabey/devTrack)
+
+Application scaffold and active development on the Next.js App Router.
+
+**Stack:** Next.js, TypeScript, React  
+**Notes:** Modern full-stack TypeScript baseline for ongoing product work.
+
+## How I work
+
+- Define clear boundaries between UI, API, and data layers before scaling feature surface area.
+- Prefer documented run paths (`docker compose up`, explicit dev scripts) so others can onboard quickly.
+- Choose stacks for the problem—Python or Node on the backend, React-family UIs on the front—rather than one-size-fits-all MERN.
+- Ship incrementally: working README, env examples, and reproducible local setup alongside code.
+- Keep learning visible through maintained repos and iterative refactors, not badge walls.
+
+## Connect
+
+- **GitHub:** [devCabey](https://github.com/devCabey)
+- **LinkedIn:** [caleb-okyere](https://www.linkedin.com/in/caleb-okyere-296039169)
+- **Email:** [calebokyere1@gmail.com](mailto:calebokyere1@gmail.com)
+
+---
+
+<!--
+GitHub profile settings (apply at github.com/settings/profile):
+
+Bio:
+Senior full-stack engineer · Python & JavaScript/TypeScript · APIs, React/Next.js, Docker
+
+Suggested pinned repositories:
+- bible_app
+- ecommerce-assessment
+- project-coffeeshop
+- devTrack
+- project-eks (optional)
+- expense-tracker (optional)
+-->
