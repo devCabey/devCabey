@@ -3,80 +3,46 @@
 **Senior Full-Stack Engineer** · Python & JavaScript/TypeScript  
 Accra, Ghana
 
-I build and ship full-stack web products—APIs, user interfaces, and containerized deployments—across the Python and JavaScript ecosystems.
-
-## About
-
-I work end to end on web applications: designing API boundaries, implementing backend services, and delivering frontend experiences that are maintainable in production. My public work spans **Node.js** and **Python (Flask)** backends, **React**, **Next.js**, and **Vue** frontends, and **GraphQL** where a typed API layer fits the product.
-
-I care about runnable projects—Docker Compose for local and deploy-shaped setups, clear READMEs, and pragmatic trade-offs over stack hype. Recent focus includes TypeScript-first full-stack apps and product-style builds rather than tutorial clones.
+I build and ship full-stack web products: APIs, user interfaces and containerized deployments, across the JavaScript and Python ecosystems. I've been building software professionally since 2019, and today I work on a YC-backed product.
 
 ## Core stack
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | Python, JavaScript, TypeScript |
-| **Backend** | Node.js, Flask, GraphQL |
-| **Frontend** | React, Next.js, Vue |
-| **Platform** | Docker, Docker Compose; Kubernetes/EKS (project work) |
+| **Languages** | TypeScript, JavaScript, Python |
+| **Frontend** | React, Next.js, React Native, Tailwind CSS |
+| **Backend** | Node.js, Express, GraphQL, Flask |
+| **Data** | PostgreSQL, Sequelize, SQLAlchemy |
+| **AI** | OpenAI and Google Cloud speech APIs |
+| **Platform** | Docker, Docker Compose, Kubernetes on AWS EKS (project work) |
 
 ## Featured work
 
 ### [bible_app](https://github.com/devCabey/bible_app)
 
-AI-assisted Bible quotation app with a split client/server layout and containerized workflow.
+Speak, or play a sermon, and the app shows the Bible verse being quoted within seconds.
 
-**Stack:** React, Vite, TypeScript, Node.js, Docker Compose  
-**Notes:** Multi-service setup (client, server, database); verse data and extraction utilities on the backend.
+**How it works:** the React client streams microphone audio over Socket.IO; the Node server transcribes it live with Google Cloud Speech-to-Text, uses GPT-4o to extract the scripture reference, and looks the verse up in PostgreSQL across 25 translations.  
+**Stack:** React 19, TypeScript, Vite, Node.js, Socket.IO, PostgreSQL, OpenAI, Docker Compose
 
 ### [ecommerce-assessment](https://github.com/devCabey/ecommerce-assessment)
 
-E-commerce flow with a GraphQL API and separate storefront and admin surfaces.
+A 2023 take-home: a GraphQL API with a storefront client for catalog, cart and checkout.
 
-**Stack:** TypeScript, GraphQL, React, Vite  
-**Notes:** Client and admin apps against a shared GraphQL engine; structured for catalog, cart, and checkout flows.
+**Stack:** TypeScript, GraphQL, React
 
-### [project-coffeeshop](https://github.com/devCabey/project-coffeeshop)
+## Earlier work
 
-Full-stack café menu application with role-based access for public users, baristas, and managers.
+- [project-coffeeshop](https://github.com/devCabey/project-coffeeshop): Flask API with Auth0 role-based access and an Ionic frontend
+- [project-trivia](https://github.com/devCabey/project-trivia): Flask and PostgreSQL REST API with a React client
+- [project-fyurr](https://github.com/devCabey/project-fyurr): Flask and SQLAlchemy course work, starting with the Fyyur venue-booking app
+- [project-eks](https://github.com/devCabey/project-eks): a Flask JWT API, containerized and deployed to Kubernetes on AWS EKS through a CodePipeline and CodeBuild pipeline
 
-**Stack:** Python (Flask), SQLAlchemy, TypeScript, Ionic  
-**Notes:** Backend API with Auth0 integration; frontend consumes REST endpoints for drinks and recipes.
+## Building in 2027
 
-### [devTrack](https://github.com/devCabey/devTrack)
-
-Application scaffold and active development on the Next.js App Router.
-
-**Stack:** Next.js, TypeScript, React  
-**Notes:** Modern full-stack TypeScript baseline for ongoing product work.
-
-## How I work
-
-- Define clear boundaries between UI, API, and data layers before scaling feature surface area.
-- Prefer documented run paths (`docker compose up`, explicit dev scripts) so others can onboard quickly.
-- Choose stacks for the problem—Python or Node on the backend, React-family UIs on the front—rather than one-size-fits-all MERN.
-- Ship incrementally: working README, env examples, and reproducible local setup alongside code.
-- Keep learning visible through maintained repos and iterative refactors, not badge walls.
+A production full-stack product, built in public: Next.js, Node, a Python (FastAPI) service with an AI feature, PostgreSQL, Redis and AWS, with its design docs, migration plans and postmortems in the repo. Follow along here.
 
 ## Connect
 
-- **GitHub:** [devCabey](https://github.com/devCabey)
-- **LinkedIn:** [caleb-okyere](https://www.linkedin.com/in/caleb-okyere-296039169)
+- **LinkedIn:** [Caleb Okyere](https://www.linkedin.com/in/calebokyere-296039169)
 - **Email:** [calebokyere1@gmail.com](mailto:calebokyere1@gmail.com)
-
----
-
-<!--
-GitHub profile settings (apply at github.com/settings/profile):
-
-Bio:
-Senior full-stack engineer · Python & JavaScript/TypeScript · APIs, React/Next.js, Docker
-
-Suggested pinned repositories:
-- bible_app
-- ecommerce-assessment
-- project-coffeeshop
-- devTrack
-- project-eks (optional)
-- expense-tracker (optional)
--->
