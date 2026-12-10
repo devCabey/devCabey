@@ -44,5 +44,5 @@ A production full-stack product, built in public: Next.js, Node, a Python (FastA
 
 ## Connect
 
-- **LinkedIn:** [Caleb Okyere](https://www.linkedin.com/in/calebokyere-296039169)
+- **LinkedIn:** [Caleb Okyere](https://www.linkedin.com/in/caleb-okyere-296039169)
 - **Email:** [calebokyere1@gmail.com](mailto:calebokyere1@gmail.com)
